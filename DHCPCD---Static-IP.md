@@ -10,8 +10,8 @@ Such as:
 
 `interface wlan0`
 
-`>         static ip_address=192.168.1.245/24`
+`        static ip_address=192.168.1.245/24`
 
-`>        static routers=192.168.1.1`
+`       static routers=192.168.1.1`
 
-`>        static domain_name_servers=127.0.0.1`
+`       static domain_name_servers=127.0.0.1`
