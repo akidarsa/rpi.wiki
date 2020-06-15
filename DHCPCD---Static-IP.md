@@ -9,6 +9,9 @@ You can add the appropriate interface such as eth0, wlan0 etc.
 Such as:
 
 `interface wlan0`
-        `static ip_address=192.168.1.245/24`
-        `static routers=192.168.1.1`
-        `static domain_name_servers=127.0.0.1`
+
+`        static ip_address=192.168.1.245/24`
+
+`        static routers=192.168.1.1`
+
+`        static domain_name_servers=127.0.0.1`
