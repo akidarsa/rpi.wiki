@@ -60,7 +60,7 @@ Secure and Enable wireguard
 I have created a script that will allow you to create future peers easily. The script will look at the latest number of peer, generate the required keys, add the keys to the peer and server config files and finally generate the QR code.  
 To ensure that there will be no problems, the script will start from Peer 5.
 
-[Download Here](https://github.com/akidarsa/rpi/blob/master/Create_wg_peer.sh)
+[Download Here](https://github.com/akidarsa/rpi/blob/master/wg_create_peer.sh)
 
 Reference:
 https://www.reddit.com/r/pihole/comments/bnihyz/guide_how_to_install_wireguard_on_a_raspberry_pi/
