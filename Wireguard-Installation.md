@@ -38,10 +38,10 @@ The command below should return 1 if the command above is executed successfully
 `sysctl net.ipv4.ip_forward `
 
 Secure and Enable wireguard  
-      systemctl enable wg-quick@wg0
-      chown -R root:root /etc/wireguard/
-      chmod -R og-rwx /etc/wireguard/*
-      wg-quick up wg0
+`systemctl enable wg-quick@wg0`  
+`chown -R root:root /etc/wireguard/`  
+`chmod -R og-rwx /etc/wireguard/*`  
+`wg-quick up wg0`  
 
 ### Initial Server Config  
       [Interface]
