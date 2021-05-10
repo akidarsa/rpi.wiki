@@ -16,3 +16,7 @@ This wiki acts as a reminder as well of what I did to help when I need to reinst
 ## VPN Settings
 
 [Wireguard](https://github.com/akidarsa/rpi/wiki/Wireguard-Installation)
+
+## DHCP Settings
+
+[Pi-Hole Class ID DHCP](https://github.com/akidarsa/rpi/wiki/DHCP-with-pihole-FTL)
